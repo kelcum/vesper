@@ -49,7 +49,7 @@ tauri-plugin-global-shortcut = "2"
 
 [target.'cfg(windows)'.dependencies]
 windows-registry = "0.6"
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
   "Win32_Foundation",
   "Win32_Security",
   "Win32_Storage_FileSystem",
@@ -91,7 +91,7 @@ core-graphics = "0.25"
 tempfile = "3"
 
 [target.'cfg(windows)'.dev-dependencies]
-windows = { version = "0.62", features = ["Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D_Fxc"] }
+windows = { version = "0.101", features = ["Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D_Fxc"] }
 
 [profile.release]
 codegen-units = 1
