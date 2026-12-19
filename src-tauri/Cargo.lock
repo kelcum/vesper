@@ -4685,7 +4685,7 @@ dependencies = [
  "url",
  "uuid",
  "windows",
- "windows-registry 0.6.1",
+ "windows-registry 0.101.0",
  "zip",
 ]
 
